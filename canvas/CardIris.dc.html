@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>虹雾 用户卡</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 354px; height: 224px; box-sizing: border-box; overflow: hidden; border-radius: 18px; background: #EDE6EE; font-family: Inter, 'PingFang SC', system-ui, sans-serif; color: #2E4468">
+<img src="/_blob/ff003ae93dbcc778cd460f9601bd6bb0" alt="长虹玻璃前的粉色香水瓶，一枝兰花弯过球形瓶盖" style="position: absolute; left: 0; top: 0; width: 354px; height: 224px; object-fit: cover">
+<div style="position: relative; width: 354px; height: 224px; box-sizing: border-box; padding: 32px 24px 24px; display: flex; flex-direction: column; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0; font-size: 27px; font-weight: 400; line-height: 1.2">[昵称]</h2>
+<p style="margin: 0; font-size: 13px; line-height: 1.4">@[用户名]</p>
+</div>
+<div style="display: flex; gap: 16px; font-size: 13px; line-height: 1.4">
+<span>[N] 件</span>
+<span>本月记录 [N] 次</span>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":354,"height":224}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
