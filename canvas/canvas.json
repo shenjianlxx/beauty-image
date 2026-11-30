@@ -1,0 +1,23 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-12-01T00:03:00+01:00" },
+  "title": "品牌视觉图 · 用户卡",
+  "launch": { "view": "canvas" },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": { "x": 0, "y": 0, "w": 354, "h": 224, "title": "静水 · 用户卡", "radius": 18 },
+    "CardVine.dc.html": { "x": 560, "y": 0, "w": 354, "h": 224, "title": "藤影 · 用户卡", "radius": 18 },
+    "CardIris.dc.html": { "x": 1120, "y": 0, "w": 354, "h": 224, "title": "虹雾 · 用户卡", "radius": 18 },
+    "CardNight.dc.html": { "x": 1680, "y": 0, "w": 354, "h": 224, "title": "夜光 · 用户卡（深色模式）", "radius": 18 },
+    "PosterWater.dc.html": { "x": 0, "y": 720, "w": 480, "h": 600, "title": "静水 · 主视觉" },
+    "PosterVine.dc.html": { "x": 560, "y": 720, "w": 480, "h": 600, "title": "藤影 · 主视觉" },
+    "PosterIris.dc.html": { "x": 1120, "y": 720, "w": 480, "h": 600, "title": "虹雾 · 主视觉" },
+    "PosterNight.dc.html": { "x": 1680, "y": 720, "w": 480, "h": 600, "title": "夜光 · 主视觉（深色模式）" }
+  },
+  "order": ["Main.dc.html", "CardVine.dc.html", "CardIris.dc.html", "CardNight.dc.html", "PosterWater.dc.html", "PosterVine.dc.html", "PosterIris.dc.html", "PosterNight.dc.html"],
+  "notes": {
+    "t-cards": { "x": 0, "y": -240, "text": "用户卡 354 × 224", "kind": "title1", "maxW": 2160 },
+    "t-posters": { "x": 0, "y": 480, "text": "品牌主视觉 4 : 5", "kind": "title1", "maxW": 2160 }
+  },
+  "designSystems": []
+}
